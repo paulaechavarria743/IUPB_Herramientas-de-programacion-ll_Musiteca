@@ -1,0 +1,12 @@
+{
+    "java.project.sourcePaths": [
+        "src/iconos",
+        "src"
+    ],
+    "java.project.referencedLibraries": [
+        "lib\\jl1.0.jar",
+        "c:\\Users\\PAULA\\Downloads\\Musiteca\\lib\\jackson-core-2.18.3.jar",
+        "c:\\Users\\PAULA\\Downloads\\Musiteca\\lib\\jackson-databind-2.18.3.jar",
+        "c:\\Users\\PAULA\\Downloads\\Musiteca\\lib\\jackson-annotations-2.18.1.jar"
+    ]
+}
